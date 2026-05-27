@@ -4,9 +4,11 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0066CC,50:1A90FF,100:00BFFF&height=180&section=header&text=Nguyen%20Thanh%20Hoang&fontSize=42&fontColor=FFFFFF&animation=twinkling&fontAlignY=32&desc=AI%20Engineer%20%7C%20MLOps%20%7C%20Researcher&descAlignY=52&descSize=18&descColor=E0F4FF" width="100%"/>
 
 <!-- Doraemon Bell Icon -->
-<img src="https://em-content.zobj.net/source/microsoft-teams/363/bell_1f514.png" width="36"/>
-<img src="https://em-content.zobj.net/source/microsoft-teams/363/robot_1f916.png" width="36"/>
-<img src="https://em-content.zobj.net/source/microsoft-teams/363/bell_1f514.png" width="36"/>
+<p align="center">
+  <img src="https://em-content.zobj.net/source/microsoft-teams/363/bell_1f514.png" width="36"/>
+  <img src="https://em-content.zobj.net/source/microsoft-teams/363/robot_1f916.png" width="36"/>
+  <img src="https://em-content.zobj.net/source/microsoft-teams/363/bell_1f514.png" width="36"/>
+</p>
 
 <!-- Animated Typing - Doraemon accent color -->
 <a href="https://git.io/typing-svg">
